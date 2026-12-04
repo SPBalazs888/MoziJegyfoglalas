@@ -146,6 +146,63 @@ namespace MoziJegyfoglalas
         private static void Statisztika()
         {
             Console.WriteLine("TODO: foglalt/szabad helyek, bevétel és kihasználtság.");
+            int szabad = 0;
+            int foglalt = 0;
+            int bevetel = 0;
+
+            for (int i = 0; i < Foglalt.Length; i++)
+            {
+                if (Foglalt[i])
+                {
+                    if (i <= 4)
+                    {
+                        
+                        bevetel += HelyAra(i);
+                        foglalt++;
+                    }
+
+                    else if (i <= 14)
+                    {
+                        
+                        foglalt++;
+                        bevetel += HelyAra(i);
+                    }
+
+                    else
+                    {
+                        
+                        foglalt++;
+                        bevetel += HelyAra(i);
+                    }
+
+                }
+                else
+                {
+                    if (i <= 4)
+                    {
+                        
+                        szabad++;
+                    }
+
+                    else if (i <= 14)
+                    {
+                        
+                        szabad++;
+                    }
+
+                    else
+                    {
+                        
+                        szabad++;
+                    }
+
+                }
+
+            }
+            Console.WriteLine($"Foglalt helyek: {foglalt}");
+            Console.WriteLine($"Szabad helyek: {szabad}");
+            Console.WriteLine($"Várható bevétel: {bevetel}");
+            Console.WriteLine($"Foglalt helyek százalékos értéke: {foglalt / 20 * 100}%");
         }
 
         // 5. FELADAT – 15 pont
