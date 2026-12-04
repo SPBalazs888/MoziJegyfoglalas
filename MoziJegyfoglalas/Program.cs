@@ -73,17 +73,17 @@ namespace MoziJegyfoglalas
                 {
                     if (i <= 4) 
                     {
-                        Console.WriteLine($"{i + 1}. hely:    X     3000Ft");
+                        Console.WriteLine($"{i + 1}. hely:    X     {HelyAra(i)}Ft");
                     }
 
                     else if (i <= 14)
                     {
-                        Console.WriteLine($"{i + 1}. hely:    X     2500 Ft");
+                        Console.WriteLine($"{i + 1}. hely:    X     {HelyAra(i)}Ft");
                     }
 
                     else
                     {
-                        Console.WriteLine($"{i + 1}. hely:    X     2000Ft");
+                        Console.WriteLine($"{i + 1}. hely:    X     {HelyAra(i)}Ft");
                     }
                     
                 }
@@ -91,17 +91,17 @@ namespace MoziJegyfoglalas
                 {
                     if (i <= 4)
                     {
-                        Console.WriteLine($"{i + 1}. hely:    O     3000Ft");
+                        Console.WriteLine($"{i + 1}. hely:    X      {HelyAra(i)}Ft");
                     }
 
                     else if (i <= 14)
                     {
-                        Console.WriteLine($"{i + 1}. hely:    O     2500 Ft");
+                        Console.WriteLine($"{i + 1}. hely:    X      {HelyAra(i)}Ft");
                     }
 
                     else
                     {
-                        Console.WriteLine($"{i + 1}. hely:    O     2000Ft");
+                        Console.WriteLine($"{i + 1}. hely:    X      {HelyAra(i)}Ft");
                     }
 
                 }
@@ -114,6 +114,8 @@ namespace MoziJegyfoglalas
         // 2. FELADAT – 25 pont
         private static void Foglalas()
         {
+            Console.WriteLine("Add meg melyik helyet szeretnéd lefoglalni: ");
+
             Console.WriteLine("TODO: helyszám bekérése, ellenőrzése, foglalás.");
         }
 
