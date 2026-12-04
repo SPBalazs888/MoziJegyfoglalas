@@ -67,7 +67,48 @@ namespace MoziJegyfoglalas
         // 1. FELADAT – 15 pont
         private static void HelyekKiirasa()
         {
-            Console.WriteLine("TODO: mind a 20 hely száma, O/X állapota és jegyára.");
+            for (int i = 0; i < Foglalt.Length; i++)
+            {
+                if (Foglalt[i])
+                {
+                    if (i <= 4) 
+                    {
+                        Console.WriteLine($"{i + 1}. hely:    X     3000Ft");
+                    }
+
+                    else if (i <= 14)
+                    {
+                        Console.WriteLine($"{i + 1}. hely:    X     2500 Ft");
+                    }
+
+                    else
+                    {
+                        Console.WriteLine($"{i + 1}. hely:    X     2000Ft");
+                    }
+                    
+                }
+                else
+                {
+                    if (i <= 4)
+                    {
+                        Console.WriteLine($"{i + 1}. hely:    O     3000Ft");
+                    }
+
+                    else if (i <= 14)
+                    {
+                        Console.WriteLine($"{i + 1}. hely:    O     2500 Ft");
+                    }
+
+                    else
+                    {
+                        Console.WriteLine($"{i + 1}. hely:    O     2000Ft");
+                    }
+
+                }
+
+            }
+
+            Console.ReadLine();
         }
 
         // 2. FELADAT – 25 pont
