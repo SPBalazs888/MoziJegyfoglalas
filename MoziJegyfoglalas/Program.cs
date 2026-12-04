@@ -145,7 +145,6 @@ namespace MoziJegyfoglalas
         // 4. FELADAT – 25 pont
         private static void Statisztika()
         {
-            Console.WriteLine("TODO: foglalt/szabad helyek, bevétel és kihasználtság.");
             int szabad = 0;
             double foglalt = 0;
             int bevetel = 0;
@@ -223,7 +222,6 @@ namespace MoziJegyfoglalas
             {
                 Console.WriteLine("Nincs szabad hely");
             }
-            Console.WriteLine("TODO: a legkisebb számú szabad hely megkeresése.");
         }
     }
 }
