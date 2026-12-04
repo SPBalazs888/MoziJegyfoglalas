@@ -204,10 +204,25 @@ namespace MoziJegyfoglalas
             Console.WriteLine($"Várható bevétel: {bevetel}");
             Console.WriteLine($"Foglalt helyek százalékos értéke: {foglalt / 20 * 100}%");
         }
-
+         
         // 5. FELADAT – 15 pont
         private static void ElsoSzabadHely()
         {
+            bool talalat = false;
+            for (int i = 0; i < Foglalt.Length; i++)
+            {
+                if (!Foglalt[i])
+                {
+                    Console.WriteLine($"Az első szabad hely: {i + 1}");
+                    talalat = true;
+                    return;
+                }
+                
+            }
+            if (talalat)
+            {
+                Console.WriteLine("Nincs szabad hely");
+            }
             Console.WriteLine("TODO: a legkisebb számú szabad hely megkeresése.");
         }
     }
