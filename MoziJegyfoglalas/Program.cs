@@ -147,7 +147,7 @@ namespace MoziJegyfoglalas
         {
             Console.WriteLine("TODO: foglalt/szabad helyek, bevétel és kihasználtság.");
             int szabad = 0;
-            int foglalt = 0;
+            double foglalt = 0;
             int bevetel = 0;
 
             for (int i = 0; i < Foglalt.Length; i++)
