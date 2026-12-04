@@ -91,17 +91,17 @@ namespace MoziJegyfoglalas
                 {
                     if (i <= 4)
                     {
-                        Console.WriteLine($"{i + 1}. hely:    X      {HelyAra(i)}Ft");
+                        Console.WriteLine($"{i + 1}. hely:    O      {HelyAra(i)}Ft");
                     }
 
                     else if (i <= 14)
                     {
-                        Console.WriteLine($"{i + 1}. hely:    X      {HelyAra(i)}Ft");
+                        Console.WriteLine($"{i + 1}. hely:    O      {HelyAra(i)}Ft");
                     }
 
                     else
                     {
-                        Console.WriteLine($"{i + 1}. hely:    X      {HelyAra(i)}Ft");
+                        Console.WriteLine($"{i + 1}. hely:    O      {HelyAra(i)}Ft");
                     }
 
                 }
@@ -113,10 +113,18 @@ namespace MoziJegyfoglalas
 
         // 2. FELADAT – 25 pont
         private static void Foglalas()
-        {
-            Console.WriteLine("Add meg melyik helyet szeretnéd lefoglalni: ");
-
-            Console.WriteLine("TODO: helyszám bekérése, ellenőrzése, foglalás.");
+        { 
+            int akarthely = SzamBekeres("Add meg melyik helyet szeretnéd lefoglalni: ");
+            if (Foglalt[akarthely-1])
+            {
+                Console.WriteLine("Ez a hely már le lett foglalva");
+            }
+            else
+            {
+                Console.WriteLine("A hely le lett foglalva");
+                Foglalt[akarthely - 1] = true;
+                Console.WriteLine($"A jegy ára {HelyAra(akarthely)}Ft");
+            }
         }
 
         // 3. FELADAT – 20 pont
